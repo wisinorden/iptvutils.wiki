@@ -24,3 +24,7 @@ sudo setcap cap_net_admin,cap_net_raw+eip $(readlink -f $(which bash))
 ```
 
 One might think that we shouldn't have to set all the capability bits (who inherits whom?), but that doesn't work.
+
+## Debug symbols missing (qtbase5-dbg)
+
+See: https://wiki.ubuntu.com/Debug%20Symbol%20Packages
